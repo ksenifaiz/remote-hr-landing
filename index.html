@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Кадровый консалтинг для бизнеса: аудит кадровых документов, ЛНА, сопровождение проверок. Удалённо." />
+    <title>Remote HR — кадровый консалтинг</title>
+    <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="header" data-header>
+        <div class="container header__inner">
+            <a class="logo" href="#top" aria-label="Remote HR">
+                <span class="logo__mark">RH</span>
+                <span class="logo__text">Remote HR</span>
+            </a>
+
+            <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false"
+                aria-controls="site-nav" data-burger>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+
+            <nav class="nav" id="site-nav" data-nav>
+                <ul class="nav__list">
+                    <li><a class="nav__link" href="#about">О сервисе</a></li>
+                    <li><a class="nav__link" href="#services">Услуги</a></li>
+                    <li><a class="nav__link" href="#process">Как работаем</a></li>
+                    <li><a class="nav__link" href="#cases">Кейсы</a></li>
+                    <li><a class="nav__link" href="#faq">FAQ</a></li>
+                    <li><a class="nav__link" href="#contacts">Контакты</a></li>
+                </ul>
+
+                <button class="btn btn--primary nav__cta" type="button" data-open-modal="consult">
+                    Получить консультацию
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="container hero__inner">
+                <div class="hero__content">
+                    <p class="badge">Удалённо • Конфиденциально • По регламентам</p>
+                    <h1 class="hero__title">
+                        Кадровый консалтинг для бизнеса — без хаоса в документах
+                    </h1>
+                    <p class="hero__subtitle">
+                        Аудит кадровых документов, локально-нормативные акты, сопровождение проверок и
+                        оптимизация HR-процессов. Понятно, аккуратно, в срок.
+                    </p>
+
+                    <div class="hero__actions">
+                        <button class="btn btn--primary" type="button" data-open-modal="consult">
+                            Получить консультацию
+                        </button>
+                        <a class="btn btn--ghost" href="#services">Посмотреть услуги</a>
+                    </div>
+
+                    <div class="hero__meta">
+                        <div class="stat">
+                            <div class="stat__value">5–10</div>
+                            <div class="stat__label">рабочих дней на аудит</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__value">NDA</div>
+                            <div class="stat__label">по запросу</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat__value">1</div>
+                            <div class="stat__label">контактное лицо</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero__card" aria-hidden="true">
+                    <div class="glass">
+                        <h3 class="glass__title">Что вы получаете</h3>
+                        <ul class="checklist">
+                            <li>Карту рисков и приоритеты</li>
+                            <li>Список документов “что исправить”</li>
+                            <li>Шаблоны/рекомендации по ЛНА</li>
+                            <li>План действий на 30 дней</li>
+                        </ul>
+                        <div class="glass__note">
+                            <span class="dot"></span>
+                            Работаем аккуратно: требования, сроки, фиксация изменений.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">О сервисе</h2>
+                    <p class="section__desc">
+                        Помогаем навести порядок в кадровых процессах и снизить риски: от аудита до внедрения.
+                    </p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="feature">
+                        <h3 class="feature__title">Работа по требованиям</h3>
+                        <p class="feature__text">Фиксируем задачи, сроки и результаты. Никаких “потом разберёмся”.</p>
+                    </article>
+                    <article class="feature">
+                        <h3 class="feature__title">Конфиденциальность</h3>
+                        <p class="feature__text">Берегём данные. По запросу — соглашение NDA.</p>
+                    </article>
+                    <article class="feature">
+                        <h3 class="feature__title">Удалённый формат</h3>
+                        <p class="feature__text">Коммуникации в удобных каналах, отчёты в понятном виде.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="section section--muted" id="services">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">Услуги</h2>
+                    <p class="section__desc">Выберите нужный формат — от точечного запроса до сопровождения.</p>
+                </div>
+
+                <div class="grid-cards">
+                    <article class="card">
+                        <h3 class="card__title">Аудит кадровых документов</h3>
+                        <p class="card__text">Проверка документов, выявление рисков, рекомендации по исправлениям.</p>
+                        <ul class="card__list">
+                            <li>чек-лист “что не так”</li>
+                            <li>приоритеты и сроки</li>
+                            <li>шаблоны/правки</li>
+                        </ul>
+                        <button class="link-btn" type="button" data-open-modal="consult"
+                            data-subject="Аудит кадровых документов">
+                            Запросить аудит →
+                        </button>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Локально-нормативные акты</h3>
+                        <p class="card__text">Подготовка/актуализация ЛНА под текущие требования и практику.</p>
+                        <ul class="card__list">
+                            <li>структура и шаблоны</li>
+                            <li>согласование правок</li>
+                            <li>внедрение</li>
+                        </ul>
+                        <button class="link-btn" type="button" data-open-modal="consult"
+                            data-subject="Локально-нормативные акты">
+                            Подготовить ЛНА →
+                        </button>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">Подготовка к проверкам</h3>
+                        <p class="card__text">Собираем документы, устраняем риски, выстраиваем процесс коммуникаций.</p>
+                        <ul class="card__list">
+                            <li>план подготовки</li>
+                            <li>контроль исправлений</li>
+                            <li>сопровождение</li>
+                        </ul>
+                        <button class="link-btn" type="button" data-open-modal="consult"
+                            data-subject="Подготовка к проверкам">
+                            Подготовиться →
+                        </button>
+                    </article>
+
+                    <article class="card">
+                        <h3 class="card__title">HR-аутсорсинг</h3>
+                        <p class="card__text">Постоянное сопровождение HR-задач и документов компании.</p>
+                        <ul class="card__list">
+                            <li>регламенты</li>
+                            <li>документооборот</li>
+                            <li>контроль сроков</li>
+                        </ul>
+                        <button class="link-btn" type="button" data-open-modal="consult" data-subject="HR-аутсорсинг">
+                            Обсудить формат →
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS -->
+        <section class="section" id="process">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">Как работаем</h2>
+                    <p class="section__desc">Понятный процесс, чтобы результат был предсказуем.</p>
+                </div>
+
+                <ol class="steps">
+                    <li class="step">
+                        <div class="step__num">01</div>
+                        <div class="step__body">
+                            <h3 class="step__title">Короткая консультация</h3>
+                            <p class="step__text">Уточняем задачу, контекст, сроки, согласуем формат.</p>
+                        </div>
+                    </li>
+                    <li class="step">
+                        <div class="step__num">02</div>
+                        <div class="step__body">
+                            <h3 class="step__title">Сбор и анализ</h3>
+                            <p class="step__text">Проверяем документы, фиксируем риски и “быстрые победы”.</p>
+                        </div>
+                    </li>
+                    <li class="step">
+                        <div class="step__num">03</div>
+                        <div class="step__body">
+                            <h3 class="step__title">Рекомендации и правки</h3>
+                            <p class="step__text">Готовим план действий, шаблоны и изменения.</p>
+                        </div>
+                    </li>
+                    <li class="step">
+                        <div class="step__num">04</div>
+                        <div class="step__body">
+                            <h3 class="step__title">Внедрение и сопровождение</h3>
+                            <p class="step__text">Помогаем внедрить, контролируем сроки, отвечаем на вопросы.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- CASES -->
+        <section class="section section--muted" id="cases">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">Кейсы</h2>
+                    <p class="section__desc">Примеры типовых задач (обезличено).</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="case">
+                        <h3 class="case__title">Аудит + план исправлений</h3>
+                        <p class="case__text">Сформирован список рисков и правок по кадровым документам, внедрён
+                            контроль
+                            сроков.</p>
+                        <div class="case__tag">Результат: порядок и прозрачность</div>
+                    </article>
+
+                    <article class="case">
+                        <h3 class="case__title">Подготовка к проверке</h3>
+                        <p class="case__text">Собраны документы, устранены критичные несоответствия, выстроены
+                            коммуникации.</p>
+                        <div class="case__tag">Результат: снижение рисков</div>
+                    </article>
+
+                    <article class="case">
+                        <h3 class="case__title">Обновление ЛНА</h3>
+                        <p class="case__text">Подготовлены актуальные локальные акты, согласованы правки и внедрены
+                            процедуры.
+                        </p>
+                        <div class="case__tag">Результат: системность</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container">
+                <div class="section__head">
+                    <h2 class="section__title">FAQ</h2>
+                    <p class="section__desc">Частые вопросы перед стартом.</p>
+                </div>
+
+                <div class="faq" data-accordion>
+                    <details class="faq__item">
+                        <summary class="faq__q">Можно ли работать полностью удалённо?</summary>
+                        <div class="faq__a">
+                            Да. Для старта достаточно созвона и доступа к документам (по согласованию).
+                        </div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q">Вы подписываете NDA?</summary>
+                        <div class="faq__a">
+                            По запросу. Также можем обезличить документы и ограничить доступы.
+                        </div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q">Сколько занимает аудит?</summary>
+                        <div class="faq__a">
+                            Обычно 5–10 рабочих дней — зависит от объёма и структуры документов.
+                        </div>
+                    </details>
+
+                    <details class="faq__item">
+                        <summary class="faq__q">Как будет выглядеть результат?</summary>
+                        <div class="faq__a">
+                            Отчёт: риски, рекомендации, приоритеты, список правок и план внедрения.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTS -->
+        <section class="section section--muted" id="contacts">
+            <div class="container">
+                <div class="contact">
+                    <div class="contact__info">
+                        <h2 class="section__title">Контакты</h2>
+                        <p class="section__desc">
+                            Напишите удобным способом — ответим и предложим следующий шаг.
+                        </p>
+
+                        <ul class="contact__list">
+                            <li><strong>Email:</strong> example@mail.ru</li>
+                            <li><strong>Телефон:</strong> +7 (999) 000-00-00</li>
+                            <li><strong>Формат:</strong> удалённо</li>
+                        </ul>
+                        <button class="btn btn--primary" type="button" data-open-modal="consult">
+                            Оставить заявку
+                        </button>
+                    </div>
+
+                    <div class="contact__card" aria-hidden="true">
+                        <div class="mini">
+                            <h3 class="mini__title">Быстрый чек-лист</h3>
+                            <p class="mini__text">Проверим 10 ключевых точек кадрового контура.</p>
+                            <ul class="mini__list">
+                                <li>актуальность ЛНА</li>
+                                <li>порядок договоров</li>
+                                <li>согласия/ПДн</li>
+                                <li>сроки хранения</li>
+                            </ul>
+                            <div class="mini__hint">Можно запросить бесплатно при первом контакте.</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__left">
+                <div class="footer__brand">Remote HR</div>
+                <div class="footer__muted">© <span data-year></span> Все права защищены</div>
+            </div>
+
+            <div class="footer__right">
+                <a class="footer__link" href="#top">Наверх</a>
+                <button class="footer__link" type="button" data-open-modal="policy">Политика конфиденциальности</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODALS -->
+    <div class="modal" role="dialog" aria-modal="true" aria-hidden="true" data-modal="consult">
+        <div class="modal__backdrop" data-close-modal></div>
+        <div class="modal__panel" role="document" aria-label="Запрос консультации">
+            <div class="modal__head">
+                <h3 class="modal__title">Запрос консультации</h3>
+                <button class="icon-btn" type="button" aria-label="Закрыть" data-close-modal>×</button>
+            </div>
+
+            <form class="form" novalidate data-form>
+                <input type="hidden" name="subject" value="Консультация" data-subject />
+
+                <label class="field">
+                    <span class="field__label">Имя</span>
+                    <input class="field__control" name="name" autocomplete="name" placeholder="Ксения" />
+                    <span class="field__error" data-error-for="name"></span>
+                </label>
+
+                <label class="field">
+                    <span class="field__label">Телефон или Email</span>
+                    <input class="field__control" name="contact" autocomplete="email"
+                        placeholder="+7 999 000-00-00 / email@mail.ru" />
+                    <span class="field__error" data-error-for="contact"></span>
+                </label>
+
+                <label class="field">
+                    <span class="field__label">Комментарий</span>
+                    <textarea class="field__control" name="message" rows="4"
+                        placeholder="Коротко опишите задачу"></textarea>
+                    <span class="field__error" data-error-for="message"></span>
+                </label>
+
+                <button class="btn btn--primary form__submit" type="submit">
+                    Отправить
+                </button>
+
+                <p class="form__fineprint">
+                    Нажимая «Отправить», вы соглашаетесь на обработку персональных данных.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" role="dialog" aria-modal="true" aria-hidden="true" data-modal="policy">
+        <div class="modal__backdrop" data-close-modal></div>
+        <div class="modal__panel" role="document" aria-label="Политика конфиденциальности">
+            <div class="modal__head">
+                <h3 class="modal__title">Политика конфиденциальности</h3>
+                <button class="icon-btn" type="button" aria-label="Закрыть" data-close-modal>×</button>
+            </div>
+
+            <div class="policy">
+                <p><strong>Кратко:</strong> данные из формы используются только для связи с вами.</p>
+                <ul>
+                    <li>Мы не передаём данные третьим лицам.</li>
+                    <li>Вы можете запросить удаление данных.</li>
+                    <li>Контакт для запросов: example@mail.ru</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" aria-live="polite" aria-atomic="true" data-toast></div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
